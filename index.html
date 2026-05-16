@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meow Meow Game</title>
+    <style>
+        body { 
+            text-align: center; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: #ffe3e3; 
+            color: #4a4a4a; 
+            padding-top: 50px; 
+        }
+        h1 { color: #ff6b6b; font-size: 36px; }
+        .kucing { 
+            font-size: 100px; 
+            cursor: pointer; 
+            display: inline-block;
+            transition: transform 0.1s;
+        }
+        .kucing:active { transform: scale(0.8); }
+        .skor-box { font-size: 24px; font-weight: bold; margin: 20px; }
+    </style>
+</head>
+<body>
+
+    <h1>🐱 MEOW MEOW 🐱</h1>
+    <div class="skor-box">Meow Anda: <span id="skor">0</span></div>
+    
+    <!-- Ketuk kucing di bawah ini -->
+    <div class="kucing" onclick="tambahMeow()">🐱</div>
+    
+    <p>Ketuk pada kucing untuk bagi dia meow!</p>
+
+    <script>
+        let mata = 0;
+        function tambahMeow() {
+            mata++;
+            document.getElementById('skor').innerText = mata;
+        }
+    </script>
+
+</body>
+</html>
